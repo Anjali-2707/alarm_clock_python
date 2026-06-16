@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "time": "2026-06-17T07:30:00",
+    "label": "Morning workout",
+    "status": "cancelled"
+  },
+  {
+    "id": 2,
+    "time": "2026-06-16T14:16:06",
+    "label": "Take a break",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "time": "2026-06-16T14:07:49",
+    "label": "Take a short break",
+    "status": "triggered"
+  }
+]
